@@ -3,3 +3,4 @@
 - 2026-09-25 13:28 - Polish Streamlit demos
 - 2026-09-25 14:17 - Review output parsers
 - 2026-09-25 15:52 - Add output parser examples with manual and LCEL chaining
+- 2026-09-25 16:48 - Clean up example scripts
