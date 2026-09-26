@@ -11,3 +11,4 @@
 - 2026-09-26 07:17 - Improve documentation
 - 2026-09-26 09:37 - Expand runnable examples
 - 2026-09-26 14:26 - Refine prompt templates
+- 2026-09-26 14:39 - Tweak retrieval experiments
