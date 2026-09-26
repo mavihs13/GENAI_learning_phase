@@ -13,3 +13,4 @@
 - 2026-09-26 14:26 - Refine prompt templates
 - 2026-09-26 14:39 - Tweak retrieval experiments
 - 2026-09-26 16:55 - Revisit message handling
+- 2026-09-26 22:12 - Expand runnable examples
