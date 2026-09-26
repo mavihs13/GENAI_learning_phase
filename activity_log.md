@@ -14,3 +14,4 @@
 - 2026-09-26 14:39 - Tweak retrieval experiments
 - 2026-09-26 16:55 - Revisit message handling
 - 2026-09-26 22:12 - Expand runnable examples
+- 2026-09-26 23:11 - Improve documentation
