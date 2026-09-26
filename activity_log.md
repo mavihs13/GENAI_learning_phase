@@ -8,3 +8,4 @@
 - 2026-09-25 20:50 - Experiment with chains
 - 2026-09-25 21:55 - Polish Streamlit demos
 - 2026-09-25 22:01 - Practice LangChain examples
+- 2026-09-26 07:17 - Improve documentation
