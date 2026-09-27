@@ -21,3 +21,4 @@
 - 2026-09-27 10:39 - Clean up example scripts
 - 2026-09-27 11:37 - Iterate on chatbot flow
 - 2026-09-27 13:59 - Refine prompt templates
+- 2026-09-27 22:44 - Experiment with chains
