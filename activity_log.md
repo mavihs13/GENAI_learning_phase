@@ -18,3 +18,4 @@
 - 2026-09-26 23:12 - Tweak retrieval experiments
 - 2026-09-27 07:35 - Iterate on chatbot flow
 - 2026-09-27 08:52 - Test model integrations
+- 2026-09-27 10:39 - Clean up example scripts
