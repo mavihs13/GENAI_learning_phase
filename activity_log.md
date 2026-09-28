@@ -28,3 +28,4 @@
 - 2026-09-28 16:18 - Improve documentation
 - 2026-09-28 16:41 - Expand runnable examples
 - 2026-09-28 20:07 - Tweak retrieval experiments
+- 2026-09-28 21:43 - Expand runnable examples
