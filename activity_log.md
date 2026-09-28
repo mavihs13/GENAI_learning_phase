@@ -27,3 +27,4 @@
 - 2026-09-28 13:46 - Polish Streamlit demos
 - 2026-09-28 16:18 - Improve documentation
 - 2026-09-28 16:41 - Expand runnable examples
+- 2026-09-28 20:07 - Tweak retrieval experiments
