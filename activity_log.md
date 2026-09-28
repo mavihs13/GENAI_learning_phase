@@ -25,3 +25,4 @@
 - 2026-09-28 08:19 - Tweak retrieval experiments
 - 2026-09-28 12:39 - Test model integrations
 - 2026-09-28 13:46 - Polish Streamlit demos
+- 2026-09-28 16:18 - Improve documentation
