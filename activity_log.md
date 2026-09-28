@@ -23,3 +23,4 @@
 - 2026-09-27 13:59 - Refine prompt templates
 - 2026-09-27 22:44 - Experiment with chains
 - 2026-09-28 08:19 - Tweak retrieval experiments
+- 2026-09-28 12:39 - Test model integrations
