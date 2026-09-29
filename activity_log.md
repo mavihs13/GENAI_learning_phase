@@ -33,3 +33,4 @@
 - 2026-09-28 22:07 - Test model integrations
 - 2026-09-28 23:00 - Explore embeddings
 - 2026-09-29 11:38 - Practice LangChain examples
+- 2026-09-29 12:10 - Add learning notes
