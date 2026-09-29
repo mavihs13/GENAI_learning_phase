@@ -37,3 +37,4 @@
 - 2026-09-29 17:16 - Update study notes
 - 2026-09-29 20:01 - Revisit message handling
 - 2026-09-29 20:10 - Update study notes
+- 2026-09-29 21:22 - Practice LangChain examples
