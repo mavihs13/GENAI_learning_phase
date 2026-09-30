@@ -39,3 +39,4 @@
 - 2026-09-29 20:10 - Update study notes
 - 2026-09-29 21:22 - Practice LangChain examples
 - 2026-09-29 22:34 - Improve documentation
+- 2026-09-30 07:03 - Explore embeddings
