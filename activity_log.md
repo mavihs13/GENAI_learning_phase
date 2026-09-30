@@ -42,3 +42,4 @@
 - 2026-09-30 07:03 - Explore embeddings
 - 2026-09-30 10:55 - Experiment with chains
 - 2026-09-30 13:18 - Experiment with chains
+- 2026-09-30 17:35 - Iterate on chatbot flow
