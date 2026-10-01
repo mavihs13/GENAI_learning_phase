@@ -50,3 +50,4 @@
 - 2026-10-01 11:33 - Polish Streamlit demos
 - 2026-10-01 12:03 - Expand runnable examples
 - 2026-10-01 13:39 - Tweak retrieval experiments
+- 2026-10-01 15:56 - Experiment with chains
