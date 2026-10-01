@@ -46,3 +46,4 @@
 - 2026-09-30 18:20 - Explore embeddings
 - 2026-09-30 19:06 - Improve documentation
 - 2026-09-30 19:21 - Improve documentation
+- 2026-10-01 07:50 - Tweak retrieval experiments
