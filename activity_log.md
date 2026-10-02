@@ -57,3 +57,4 @@
 - 2026-10-02 11:34 - Improve documentation
 - 2026-10-02 13:19 - Clean up example scripts
 - 2026-10-02 17:33 - Improve documentation
+- 2026-10-02 17:52 - Test model integrations
