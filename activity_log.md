@@ -54,3 +54,4 @@
 - 2026-10-01 20:58 - Tweak retrieval experiments
 - 2026-10-01 21:43 - Daily progress update
 - 2026-10-02 08:00 - Expand runnable examples
+- 2026-10-02 11:34 - Improve documentation
