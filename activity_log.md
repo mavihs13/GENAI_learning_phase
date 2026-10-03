@@ -60,3 +60,4 @@
 - 2026-10-02 17:52 - Test model integrations
 - 2026-10-02 22:29 - Test model integrations
 - 2026-10-02 22:36 - Refine prompt templates
+- 2026-10-03 14:12 - Add learning notes
