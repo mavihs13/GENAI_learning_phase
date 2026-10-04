@@ -67,3 +67,4 @@
 - 2026-10-03 22:25 - Add folder READMEs, report UI, and requirement updates
 - 2026-10-04 07:50 - Improve documentation
 - 2026-10-04 09:48 - Explore embeddings
+- 2026-10-04 11:59 - Revisit message handling
