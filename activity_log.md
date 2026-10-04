@@ -70,3 +70,4 @@
 - 2026-10-04 11:59 - Revisit message handling
 - 2026-10-04 17:03 - Update study notes
 - 2026-10-04 18:37 - Polish Streamlit demos
+- 2026-10-04 22:48 - Test model integrations
