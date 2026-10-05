@@ -79,3 +79,4 @@
 - 2026-10-05 13:20 - Daily progress update
 - 2026-10-05 15:53 - Clean up example scripts
 - 2026-10-05 16:42 - Add learning notes
+- 2026-10-05 16:50 - Polish Streamlit demos
