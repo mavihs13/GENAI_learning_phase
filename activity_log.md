@@ -74,3 +74,4 @@
 - 2026-10-05 07:48 - Daily progress update
 - 2026-10-05 08:47 - Add JSON, Pydantic, and structured output parsers
 - 2026-10-05 09:27 - Tweak retrieval experiments
+- 2026-10-05 09:59 - Revisit message handling
