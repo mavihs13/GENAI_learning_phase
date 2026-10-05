@@ -77,3 +77,4 @@
 - 2026-10-05 09:59 - Revisit message handling
 - 2026-10-05 10:54 - Tweak retrieval experiments
 - 2026-10-05 13:20 - Daily progress update
+- 2026-10-05 15:53 - Clean up example scripts
