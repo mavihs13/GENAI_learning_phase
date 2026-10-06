@@ -88,3 +88,4 @@
 - 2026-10-06 14:12 - Polish Streamlit demos
 - 2026-10-06 16:47 - Daily progress update
 - 2026-10-06 19:06 - Add learning notes
+- 2026-10-06 21:46 - Iterate on chatbot flow
