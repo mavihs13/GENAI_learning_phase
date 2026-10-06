@@ -89,3 +89,4 @@
 - 2026-10-06 16:47 - Daily progress update
 - 2026-10-06 19:06 - Add learning notes
 - 2026-10-06 21:46 - Iterate on chatbot flow
+- 2026-10-06 22:57 - Practice LangChain examples
