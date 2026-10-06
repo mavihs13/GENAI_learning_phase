@@ -82,3 +82,4 @@
 - 2026-10-05 16:50 - Polish Streamlit demos
 - 2026-10-05 17:36 - Test model integrations
 - 2026-10-06 07:09 - Practice LangChain examples
+- 2026-10-06 09:24 - Improve documentation
