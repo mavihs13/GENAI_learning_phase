@@ -92,3 +92,4 @@
 - 2026-10-06 22:57 - Practice LangChain examples
 - 2026-10-06 23:43 - Review output parsers
 - 2026-10-07 07:20 - Explore embeddings
+- 2026-10-07 12:02 - Improve documentation
