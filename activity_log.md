@@ -100,3 +100,4 @@
 - 2026-10-07 21:14 - Review output parsers
 - 2026-10-07 21:59 - Test model integrations
 - 2026-10-07 23:04 - Experiment with chains
+- 2026-10-08 08:37 - Improve documentation
