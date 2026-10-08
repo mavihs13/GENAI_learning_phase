@@ -101,3 +101,4 @@
 - 2026-10-07 21:59 - Test model integrations
 - 2026-10-07 23:04 - Experiment with chains
 - 2026-10-08 08:37 - Improve documentation
+- 2026-10-08 09:59 - Update study notes
