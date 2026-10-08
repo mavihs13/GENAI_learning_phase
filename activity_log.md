@@ -103,3 +103,4 @@
 - 2026-10-08 08:37 - Improve documentation
 - 2026-10-08 09:59 - Update study notes
 - 2026-10-08 11:34 - Improve documentation
+- 2026-10-08 16:40 - Polish Streamlit demos
