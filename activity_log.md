@@ -111,3 +111,4 @@
 - 2026-10-09 13:54 - Expand runnable examples
 - 2026-10-09 18:29 - Refine prompt templates
 - 2026-10-09 20:37 - Practice LangChain examples
+- 2026-10-09 22:43 - Clean up example scripts
