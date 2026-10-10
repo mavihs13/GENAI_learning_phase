@@ -115,3 +115,4 @@
 - 2026-10-10 11:22 - Iterate on chatbot flow
 - 2026-10-10 11:43 - Review output parsers
 - 2026-10-10 12:48 - Expand runnable examples
+- 2026-10-10 16:48 - Update study notes
