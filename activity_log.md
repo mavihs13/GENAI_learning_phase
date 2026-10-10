@@ -113,3 +113,4 @@
 - 2026-10-09 20:37 - Practice LangChain examples
 - 2026-10-09 22:43 - Clean up example scripts
 - 2026-10-10 11:22 - Iterate on chatbot flow
+- 2026-10-10 11:43 - Review output parsers
