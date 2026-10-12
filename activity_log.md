@@ -129,3 +129,4 @@
 - 2026-10-12 12:53 - Improve documentation
 - 2026-10-12 15:08 - Clean up example scripts
 - 2026-10-12 17:13 - Daily progress update
+- 2026-10-12 17:30 - Tweak retrieval experiments
