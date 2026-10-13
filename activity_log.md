@@ -135,3 +135,4 @@
 - 2026-10-13 08:16 - Polish Streamlit demos
 - 2026-10-13 10:17 - Tweak retrieval experiments
 - 2026-10-13 10:42 - Experiment with chains
+- 2026-10-13 13:08 - Update study notes
