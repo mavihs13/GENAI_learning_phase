@@ -133,3 +133,4 @@
 - 2026-10-12 18:27 - Polish Streamlit demos
 - 2026-10-13 08:04 - Clean up example scripts
 - 2026-10-13 08:16 - Polish Streamlit demos
+- 2026-10-13 10:17 - Tweak retrieval experiments
