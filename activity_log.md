@@ -139,3 +139,4 @@
 - 2026-10-13 14:55 - Expand runnable examples
 - 2026-10-13 16:13 - Tweak retrieval experiments
 - 2026-10-13 19:41 - Review output parsers
+- 2026-10-13 23:17 - Update study notes
