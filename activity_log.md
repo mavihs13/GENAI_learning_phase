@@ -131,3 +131,4 @@
 - 2026-10-12 17:13 - Daily progress update
 - 2026-10-12 17:30 - Tweak retrieval experiments
 - 2026-10-12 18:27 - Polish Streamlit demos
+- 2026-10-13 08:04 - Clean up example scripts
