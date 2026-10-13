@@ -136,3 +136,4 @@
 - 2026-10-13 10:17 - Tweak retrieval experiments
 - 2026-10-13 10:42 - Experiment with chains
 - 2026-10-13 13:08 - Update study notes
+- 2026-10-13 14:55 - Expand runnable examples
