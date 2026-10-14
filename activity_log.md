@@ -141,3 +141,4 @@
 - 2026-10-13 19:41 - Review output parsers
 - 2026-10-13 23:17 - Update study notes
 - 2026-10-13 23:22 - Practice LangChain examples
+- 2026-10-14 09:08 - Improve documentation
