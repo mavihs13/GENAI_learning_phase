@@ -144,3 +144,4 @@
 - 2026-10-14 09:08 - Improve documentation
 - 2026-10-14 11:29 - Expand runnable examples
 - 2026-10-14 14:26 - Practice LangChain examples
+- 2026-10-14 14:52 - Tweak retrieval experiments
