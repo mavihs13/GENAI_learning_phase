@@ -146,3 +146,4 @@
 - 2026-10-14 14:26 - Practice LangChain examples
 - 2026-10-14 14:52 - Tweak retrieval experiments
 - 2026-10-14 15:21 - Update study notes
+- 2026-10-14 20:52 - Experiment with chains
