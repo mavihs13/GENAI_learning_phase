@@ -160,3 +160,4 @@
 - 2026-10-16 15:01 - Daily progress update
 - 2026-10-16 17:14 - Expand runnable examples
 - 2026-10-16 17:24 - Practice LangChain examples
+- 2026-10-16 20:13 - Clean up example scripts
