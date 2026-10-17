@@ -167,3 +167,4 @@
 - 2026-10-17 10:17 - Update study notes
 - 2026-10-17 13:08 - Expand runnable examples
 - 2026-10-17 14:22 - Polish Streamlit demos
+- 2026-10-17 19:07 - Improve documentation
