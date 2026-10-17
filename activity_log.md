@@ -164,3 +164,4 @@
 - 2026-10-17 07:25 - Experiment with chains
 - 2026-10-17 08:26 - Expand runnable examples
 - 2026-10-17 08:33 - Add learning notes
+- 2026-10-17 10:17 - Update study notes
