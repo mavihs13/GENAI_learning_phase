@@ -169,3 +169,4 @@
 - 2026-10-17 14:22 - Polish Streamlit demos
 - 2026-10-17 19:07 - Improve documentation
 - 2026-10-17 20:58 - Practice LangChain examples
+- 2026-10-17 21:43 - Review output parsers
