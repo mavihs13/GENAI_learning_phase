@@ -177,3 +177,4 @@
 - 2026-10-18 17:36 - Update study notes
 - 2026-10-18 18:18 - Review output parsers
 - 2026-10-18 19:54 - Explore embeddings
+- 2026-10-18 20:40 - Clean up example scripts
