@@ -174,3 +174,4 @@
 - 2026-10-18 08:39 - Experiment with chains
 - 2026-10-18 12:31 - Review output parsers
 - 2026-10-18 13:18 - Clean up example scripts
+- 2026-10-18 17:36 - Update study notes
