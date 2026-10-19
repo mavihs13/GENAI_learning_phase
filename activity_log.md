@@ -185,3 +185,4 @@
 - 2026-10-19 12:25 - Improve documentation
 - 2026-10-19 14:45 - Explore embeddings
 - 2026-10-19 18:24 - Review output parsers
+- 2026-10-19 19:30 - Tweak retrieval experiments
