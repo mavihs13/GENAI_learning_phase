@@ -183,3 +183,4 @@
 - 2026-10-19 11:01 - Improve documentation
 - 2026-10-19 12:17 - Revisit message handling
 - 2026-10-19 12:25 - Improve documentation
+- 2026-10-19 14:45 - Explore embeddings
