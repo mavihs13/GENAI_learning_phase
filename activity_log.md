@@ -180,3 +180,4 @@
 - 2026-10-18 20:40 - Clean up example scripts
 - 2026-10-18 23:14 - Daily progress update
 - 2026-10-18 23:28 - Tweak retrieval experiments
+- 2026-10-19 11:01 - Improve documentation
