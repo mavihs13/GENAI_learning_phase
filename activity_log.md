@@ -186,3 +186,4 @@
 - 2026-10-19 14:45 - Explore embeddings
 - 2026-10-19 18:24 - Review output parsers
 - 2026-10-19 19:30 - Tweak retrieval experiments
+- 2026-10-19 20:44 - Tweak retrieval experiments
