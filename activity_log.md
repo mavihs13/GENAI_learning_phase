@@ -187,3 +187,4 @@
 - 2026-10-19 18:24 - Review output parsers
 - 2026-10-19 19:30 - Tweak retrieval experiments
 - 2026-10-19 20:44 - Tweak retrieval experiments
+- 2026-10-20 10:50 - Iterate on chatbot flow
