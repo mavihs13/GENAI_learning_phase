@@ -191,3 +191,4 @@
 - 2026-10-20 12:18 - Polish Streamlit demos
 - 2026-10-20 14:21 - Improve documentation
 - 2026-10-20 18:26 - Improve documentation
+- 2026-10-20 23:09 - Experiment with chains
