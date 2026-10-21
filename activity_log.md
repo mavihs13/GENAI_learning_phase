@@ -196,3 +196,4 @@
 - 2026-10-21 11:12 - Daily progress update
 - 2026-10-21 11:41 - Refine prompt templates
 - 2026-10-21 16:13 - Update study notes
+- 2026-10-21 16:46 - Clean up example scripts
