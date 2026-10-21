@@ -192,3 +192,4 @@
 - 2026-10-20 14:21 - Improve documentation
 - 2026-10-20 18:26 - Improve documentation
 - 2026-10-20 23:09 - Experiment with chains
+- 2026-10-21 08:37 - Expand runnable examples
