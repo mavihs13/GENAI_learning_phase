@@ -208,3 +208,4 @@
 - 2026-10-22 13:10 - Practice LangChain examples
 - 2026-10-22 14:43 - Revisit message handling
 - 2026-10-22 15:51 - Refine prompt templates
+- 2026-10-22 19:02 - Refine prompt templates
