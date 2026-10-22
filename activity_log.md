@@ -205,3 +205,4 @@
 - 2026-10-22 11:57 - Add learning notes
 - 2026-10-22 12:44 - Refine prompt templates
 - 2026-10-22 13:01 - Add learning notes
+- 2026-10-22 13:10 - Practice LangChain examples
