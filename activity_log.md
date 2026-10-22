@@ -202,3 +202,4 @@
 - 2026-10-21 21:08 - Improve documentation
 - 2026-10-22 07:15 - Practice LangChain examples
 - 2026-10-22 08:29 - Tweak retrieval experiments
+- 2026-10-22 11:57 - Add learning notes
