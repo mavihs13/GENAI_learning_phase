@@ -214,3 +214,4 @@
 - 2026-10-23 14:25 - Review output parsers
 - 2026-10-23 15:18 - Experiment with chains
 - 2026-10-23 16:35 - Revisit message handling
+- 2026-10-23 18:43 - Add chain examples and parallel notes/quiz generator UI
