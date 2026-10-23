@@ -212,3 +212,4 @@
 - 2026-10-23 10:00 - Revisit message handling
 - 2026-10-23 11:39 - Tweak retrieval experiments
 - 2026-10-23 14:25 - Review output parsers
+- 2026-10-23 15:18 - Experiment with chains
