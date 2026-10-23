@@ -210,3 +210,4 @@
 - 2026-10-22 15:51 - Refine prompt templates
 - 2026-10-22 19:02 - Refine prompt templates
 - 2026-10-23 10:00 - Revisit message handling
+- 2026-10-23 11:39 - Tweak retrieval experiments
