@@ -215,3 +215,4 @@
 - 2026-10-23 15:18 - Experiment with chains
 - 2026-10-23 16:35 - Revisit message handling
 - 2026-10-23 18:43 - Add chain examples and parallel notes/quiz generator UI
+- 2026-10-23 19:26 - Clean up example scripts
