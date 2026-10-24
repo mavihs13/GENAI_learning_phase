@@ -218,3 +218,4 @@
 - 2026-10-23 19:26 - Clean up example scripts
 - 2026-10-23 22:03 - Revisit message handling
 - 2026-10-23 22:34 - Experiment with chains
+- 2026-10-24 11:46 - Iterate on chatbot flow
