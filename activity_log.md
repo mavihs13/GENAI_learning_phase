@@ -230,3 +230,4 @@
 - 2026-10-25 14:26 - Refine prompt templates
 - 2026-10-25 18:24 - Polish Streamlit demos
 - 2026-10-25 20:09 - Revisit message handling
+- 2026-10-25 22:00 - Refine prompt templates
