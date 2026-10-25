@@ -226,3 +226,4 @@
 - 2026-10-24 22:57 - Iterate on chatbot flow
 - 2026-10-25 10:47 - Revisit message handling
 - 2026-10-25 11:45 - Review output parsers
+- 2026-10-25 14:06 - Add learning notes
