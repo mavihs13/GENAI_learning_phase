@@ -227,3 +227,4 @@
 - 2026-10-25 10:47 - Revisit message handling
 - 2026-10-25 11:45 - Review output parsers
 - 2026-10-25 14:06 - Add learning notes
+- 2026-10-25 14:26 - Refine prompt templates
