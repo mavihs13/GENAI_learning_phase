@@ -232,3 +232,4 @@
 - 2026-10-25 20:09 - Revisit message handling
 - 2026-10-25 22:00 - Refine prompt templates
 - 2026-10-25 22:07 - Expand runnable examples
+- 2026-10-26 11:25 - Update study notes
