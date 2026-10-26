@@ -234,3 +234,4 @@
 - 2026-10-25 22:07 - Expand runnable examples
 - 2026-10-26 11:25 - Update study notes
 - 2026-10-26 15:41 - Practice LangChain examples
+- 2026-10-26 17:25 - Update study notes
