@@ -238,3 +238,4 @@
 - 2026-10-26 18:04 - Refine prompt templates
 - 2026-10-26 21:16 - Test model integrations
 - 2026-10-27 10:37 - Practice LangChain examples
+- 2026-10-27 11:22 - Review output parsers
