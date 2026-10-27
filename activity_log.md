@@ -237,3 +237,4 @@
 - 2026-10-26 17:25 - Update study notes
 - 2026-10-26 18:04 - Refine prompt templates
 - 2026-10-26 21:16 - Test model integrations
+- 2026-10-27 10:37 - Practice LangChain examples
