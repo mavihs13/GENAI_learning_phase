@@ -242,3 +242,4 @@
 - 2026-10-27 17:46 - Iterate on chatbot flow
 - 2026-10-27 21:18 - Polish Streamlit demos
 - 2026-10-27 22:39 - Tweak retrieval experiments
+- 2026-10-28 11:49 - Update study notes
