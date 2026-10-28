@@ -244,3 +244,4 @@
 - 2026-10-27 22:39 - Tweak retrieval experiments
 - 2026-10-28 11:49 - Update study notes
 - 2026-10-28 15:38 - Test model integrations
+- 2026-10-28 16:52 - Experiment with chains
