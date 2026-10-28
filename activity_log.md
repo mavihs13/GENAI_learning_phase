@@ -246,3 +246,4 @@
 - 2026-10-28 15:38 - Test model integrations
 - 2026-10-28 16:52 - Experiment with chains
 - 2026-10-28 20:33 - Experiment with chains
+- 2026-10-28 22:17 - Add learning notes
