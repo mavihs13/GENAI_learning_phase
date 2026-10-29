@@ -253,3 +253,4 @@
 - 2026-10-29 18:47 - Explore embeddings
 - 2026-10-29 20:20 - Iterate on chatbot flow
 - 2026-10-29 21:04 - Update study notes
+- 2026-10-29 21:46 - Refine prompt templates
