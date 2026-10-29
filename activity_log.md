@@ -250,3 +250,4 @@
 - 2026-10-29 10:03 - Daily progress update
 - 2026-10-29 17:57 - Daily progress update
 - 2026-10-29 17:59 - Polish Streamlit demos
+- 2026-10-29 18:47 - Explore embeddings
