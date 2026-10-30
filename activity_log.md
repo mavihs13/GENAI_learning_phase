@@ -259,3 +259,4 @@
 - 2026-10-30 15:32 - Expand runnable examples
 - 2026-10-30 15:34 - Expand runnable examples
 - 2026-10-30 15:59 - Daily progress update
+- 2026-10-30 16:41 - Add learning notes
