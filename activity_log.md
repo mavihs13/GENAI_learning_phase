@@ -262,3 +262,4 @@
 - 2026-10-30 16:41 - Add learning notes
 - 2026-10-30 23:00 - Expand runnable examples
 - 2026-10-30 23:13 - Refine prompt templates
+- 2026-10-31 09:27 - Experiment with chains
