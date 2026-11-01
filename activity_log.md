@@ -268,3 +268,4 @@
 - 2026-10-31 17:36 - Add learning notes
 - 2026-10-31 22:59 - Practice LangChain examples
 - 2026-11-01 10:32 - Experiment with chains
+- 2026-11-01 13:30 - Revisit message handling
