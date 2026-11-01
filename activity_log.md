@@ -271,3 +271,4 @@
 - 2026-11-01 13:30 - Revisit message handling
 - 2026-11-01 15:09 - Revisit message handling
 - 2026-11-01 16:59 - Explore embeddings
+- 2026-11-01 17:39 - Iterate on chatbot flow
