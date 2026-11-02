@@ -277,3 +277,4 @@
 - 2026-11-02 08:46 - Refine prompt templates
 - 2026-11-02 13:35 - Practice LangChain examples
 - 2026-11-02 15:47 - Explore embeddings
+- 2026-11-02 17:25 - Explore embeddings
