@@ -289,3 +289,4 @@
 - 2026-11-04 10:40 - Clean up example scripts
 - 2026-11-04 15:26 - Polish Streamlit demos
 - 2026-11-04 15:56 - Expand runnable examples
+- 2026-11-04 17:32 - Refine prompt templates
