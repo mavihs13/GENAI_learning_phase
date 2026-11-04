@@ -287,3 +287,4 @@
 - 2026-11-03 15:26 - Revisit message handling
 - 2026-11-03 20:10 - Improve documentation
 - 2026-11-04 10:40 - Clean up example scripts
+- 2026-11-04 15:26 - Polish Streamlit demos
