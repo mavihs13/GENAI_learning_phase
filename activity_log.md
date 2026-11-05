@@ -296,3 +296,4 @@
 - 2026-11-05 11:21 - Improve documentation
 - 2026-11-05 11:24 - Add learning notes
 - 2026-11-05 14:18 - Explore embeddings
+- 2026-11-05 14:27 - Refine prompt templates
