@@ -295,3 +295,4 @@
 - 2026-11-05 11:11 - Expand runnable examples
 - 2026-11-05 11:21 - Improve documentation
 - 2026-11-05 11:24 - Add learning notes
+- 2026-11-05 14:18 - Explore embeddings
