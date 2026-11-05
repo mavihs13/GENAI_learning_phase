@@ -298,3 +298,4 @@
 - 2026-11-05 14:18 - Explore embeddings
 - 2026-11-05 14:27 - Refine prompt templates
 - 2026-11-05 19:00 - Update study notes
+- 2026-11-05 19:58 - Expand runnable examples
