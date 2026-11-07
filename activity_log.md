@@ -310,3 +310,4 @@
 - 2026-11-07 08:07 - Explore embeddings
 - 2026-11-07 12:36 - Iterate on chatbot flow
 - 2026-11-07 17:35 - Improve documentation
+- 2026-11-07 20:54 - Review output parsers
