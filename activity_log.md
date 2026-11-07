@@ -308,3 +308,4 @@
 - 2026-11-06 17:29 - Explore embeddings
 - 2026-11-06 21:01 - Experiment with chains
 - 2026-11-07 08:07 - Explore embeddings
+- 2026-11-07 12:36 - Iterate on chatbot flow
