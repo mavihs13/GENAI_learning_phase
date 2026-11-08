@@ -316,3 +316,4 @@
 - 2026-11-08 13:45 - Expand runnable examples
 - 2026-11-08 13:58 - Explore embeddings
 - 2026-11-08 15:28 - Revisit message handling
+- 2026-11-08 19:35 - Practice LangChain examples
