@@ -314,3 +314,4 @@
 - 2026-11-07 23:26 - Add learning notes
 - 2026-11-08 11:58 - Practice LangChain examples
 - 2026-11-08 13:45 - Expand runnable examples
+- 2026-11-08 13:58 - Explore embeddings
