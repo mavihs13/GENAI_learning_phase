@@ -313,3 +313,4 @@
 - 2026-11-07 20:54 - Review output parsers
 - 2026-11-07 23:26 - Add learning notes
 - 2026-11-08 11:58 - Practice LangChain examples
+- 2026-11-08 13:45 - Expand runnable examples
