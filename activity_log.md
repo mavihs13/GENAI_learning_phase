@@ -319,3 +319,4 @@
 - 2026-11-08 19:35 - Practice LangChain examples
 - 2026-11-09 08:41 - Add conditional chain and feedback manager UI
 - 2026-11-09 09:24 - Polish Streamlit demos
+- 2026-11-09 10:05 - Test model integrations
