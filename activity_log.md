@@ -323,3 +323,4 @@
 - 2026-11-09 11:03 - Practice LangChain examples
 - 2026-11-09 11:54 - Add learning notes
 - 2026-11-09 16:46 - Improve documentation
+- 2026-11-09 18:25 - Update study notes
