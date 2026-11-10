@@ -330,3 +330,4 @@
 - 2026-11-10 10:32 - Add learning notes
 - 2026-11-10 12:00 - Document chains and update requirements
 - 2026-11-10 14:09 - Tweak retrieval experiments
+- 2026-11-10 18:25 - Expand runnable examples
