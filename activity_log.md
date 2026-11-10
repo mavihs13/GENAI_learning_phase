@@ -329,3 +329,4 @@
 - 2026-11-10 09:35 - Experiment with chains
 - 2026-11-10 10:32 - Add learning notes
 - 2026-11-10 12:00 - Document chains and update requirements
+- 2026-11-10 14:09 - Tweak retrieval experiments
