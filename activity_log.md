@@ -332,3 +332,4 @@
 - 2026-11-10 14:09 - Tweak retrieval experiments
 - 2026-11-10 18:25 - Expand runnable examples
 - 2026-11-10 19:45 - Daily progress update
+- 2026-11-10 19:55 - Iterate on chatbot flow
