@@ -327,3 +327,4 @@
 - 2026-11-09 22:05 - Expand runnable examples
 - 2026-11-10 07:09 - Daily progress update
 - 2026-11-10 09:35 - Experiment with chains
+- 2026-11-10 10:32 - Add learning notes
