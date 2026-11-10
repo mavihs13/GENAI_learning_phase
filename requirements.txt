@@ -1,29 +1,31 @@
-# LangChain Core
+# LangChain framework
 langchain
 langchain-core
+langchain-classic
 
-# Google Gemini Integration
+# Model integrations
+langchain-groq
 langchain-google-genai
+langchain-huggingface
+
+# Google provider SDK
 google-generativeai
 
-# Hugging Face Integration
-langchain-huggingface
+# Hugging Face local/API models and embeddings
 transformers
+torch
 huggingface-hub
 sentence-transformers
 
-# Groq Integration
-langchain-groq
-
-# Pydantic (Structured Output)
+# Structured output
 pydantic
 
-# Streamlit (UI)
+# Web UI
 streamlit
 
-# Environment Variable Management
+# Configuration
 python-dotenv
 
-# Machine Learning Utilities
+# Embedding similarity utilities
 numpy
 scikit-learn
