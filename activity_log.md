@@ -344,3 +344,4 @@
 - 2026-11-12 09:34 - Test model integrations
 - 2026-11-12 09:59 - Daily progress update
 - 2026-11-12 15:04 - Update study notes
+- 2026-11-12 16:12 - Clean up example scripts
