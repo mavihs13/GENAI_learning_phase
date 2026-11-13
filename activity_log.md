@@ -347,3 +347,4 @@
 - 2026-11-12 16:12 - Clean up example scripts
 - 2026-11-12 17:38 - Experiment with chains
 - 2026-11-12 22:44 - Explore embeddings
+- 2026-11-13 09:03 - Tweak retrieval experiments
