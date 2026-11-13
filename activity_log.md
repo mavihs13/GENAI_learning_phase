@@ -349,3 +349,4 @@
 - 2026-11-12 22:44 - Explore embeddings
 - 2026-11-13 09:03 - Tweak retrieval experiments
 - 2026-11-13 10:56 - Update study notes
+- 2026-11-13 14:52 - Expand runnable examples
