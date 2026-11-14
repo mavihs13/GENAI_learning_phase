@@ -354,3 +354,4 @@
 - 2026-11-13 19:43 - Daily progress update
 - 2026-11-13 20:21 - Polish Streamlit demos
 - 2026-11-14 08:13 - Practice LangChain examples
+- 2026-11-14 13:53 - Explore embeddings
