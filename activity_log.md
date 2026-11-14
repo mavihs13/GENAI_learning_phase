@@ -358,3 +358,4 @@
 - 2026-11-14 15:20 - Clean up example scripts
 - 2026-11-14 16:16 - Revisit message handling
 - 2026-11-14 16:49 - Update study notes
+- 2026-11-14 19:50 - Improve documentation
