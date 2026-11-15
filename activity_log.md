@@ -360,3 +360,4 @@
 - 2026-11-14 16:49 - Update study notes
 - 2026-11-14 19:50 - Improve documentation
 - 2026-11-15 07:53 - Expand runnable examples
+- 2026-11-15 12:18 - Add runnable sequence, parallel, and passthrough examples
