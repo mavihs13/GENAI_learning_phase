@@ -362,3 +362,4 @@
 - 2026-11-15 07:53 - Expand runnable examples
 - 2026-11-15 12:18 - Add runnable sequence, parallel, and passthrough examples
 - 2026-11-15 12:34 - Review output parsers
+- 2026-11-15 17:01 - Experiment with chains
