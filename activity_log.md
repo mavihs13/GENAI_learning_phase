@@ -368,3 +368,4 @@
 - 2026-11-16 10:09 - Clean up example scripts
 - 2026-11-16 10:11 - Polish Streamlit demos
 - 2026-11-16 13:20 - Tweak retrieval experiments
+- 2026-11-16 13:44 - Add learning notes
