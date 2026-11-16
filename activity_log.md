@@ -372,3 +372,4 @@
 - 2026-11-16 16:34 - Add learning notes
 - 2026-11-16 19:03 - Add learning notes
 - 2026-11-16 21:30 - Review output parsers
+- 2026-11-16 21:47 - Experiment with chains
