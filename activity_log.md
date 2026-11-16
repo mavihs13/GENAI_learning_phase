@@ -370,3 +370,4 @@
 - 2026-11-16 13:20 - Tweak retrieval experiments
 - 2026-11-16 13:44 - Add learning notes
 - 2026-11-16 16:34 - Add learning notes
+- 2026-11-16 19:03 - Add learning notes
