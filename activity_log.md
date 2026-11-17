@@ -374,3 +374,4 @@
 - 2026-11-16 21:30 - Review output parsers
 - 2026-11-16 21:47 - Experiment with chains
 - 2026-11-17 07:01 - Improve documentation
+- 2026-11-17 07:44 - Tweak retrieval experiments
