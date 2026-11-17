@@ -381,3 +381,4 @@
 - 2026-11-17 16:10 - Practice LangChain examples
 - 2026-11-17 16:56 - Experiment with chains
 - 2026-11-17 20:00 - Add learning notes
+- 2026-11-17 21:25 - Explore embeddings
