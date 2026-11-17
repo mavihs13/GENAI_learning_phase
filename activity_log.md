@@ -377,3 +377,4 @@
 - 2026-11-17 07:44 - Tweak retrieval experiments
 - 2026-11-17 11:38 - Polish Streamlit demos
 - 2026-11-17 15:05 - Practice LangChain examples
+- 2026-11-17 15:25 - Test model integrations
