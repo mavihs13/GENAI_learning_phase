@@ -382,3 +382,4 @@
 - 2026-11-17 16:56 - Experiment with chains
 - 2026-11-17 20:00 - Add learning notes
 - 2026-11-17 21:25 - Explore embeddings
+- 2026-11-17 23:36 - Update study notes
