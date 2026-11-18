@@ -389,3 +389,4 @@
 - 2026-11-18 13:48 - Tweak retrieval experiments
 - 2026-11-18 15:11 - Add learning notes
 - 2026-11-18 15:36 - Update study notes
+- 2026-11-18 15:53 - Experiment with chains
