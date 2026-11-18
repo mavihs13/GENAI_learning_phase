@@ -385,3 +385,4 @@
 - 2026-11-17 23:36 - Update study notes
 - 2026-11-18 10:13 - Update study notes
 - 2026-11-18 10:46 - Explore embeddings
+- 2026-11-18 11:55 - Practice LangChain examples
