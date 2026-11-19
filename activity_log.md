@@ -393,3 +393,4 @@
 - 2026-11-18 16:16 - Practice LangChain examples
 - 2026-11-18 16:29 - Review output parsers
 - 2026-11-18 21:12 - Practice LangChain examples
+- 2026-11-19 07:14 - Refine prompt templates
