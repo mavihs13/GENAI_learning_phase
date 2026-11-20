@@ -408,3 +408,4 @@
 - 2026-11-20 12:54 - Explore embeddings
 - 2026-11-20 13:29 - Expand runnable examples
 - 2026-11-20 13:56 - Add learning notes
+- 2026-11-20 14:30 - Polish Streamlit demos
