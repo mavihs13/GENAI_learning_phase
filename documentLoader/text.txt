@@ -1,0 +1,9 @@
+My name is Shivam Kumar Bharti. 
+I am a Computer Science Engineering student with a strong interest in software development and Artificial Intelligence. 
+I enjoy learning new technologies, solving coding problems, and building practical projects. 
+I have knowledge of Java, Python, C++, SQL, web development, and Data Structures and Algorithms. 
+I have worked on projects involving LangChain, AI healthcare applications, and automation testing.
+I consider myself hardworking, dedicated, and curious. 
+I believe in continuous learning and improving my skills.
+My short-term goal is to get placed in a good company, 
+while my long-term goal is to become a successful software engineer and contribute to innovative technologies.
