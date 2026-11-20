@@ -405,3 +405,4 @@
 - 2026-11-20 10:41 - Expand runnable examples
 - 2026-11-20 10:42 - Daily progress update
 - 2026-11-20 11:06 - Polish Streamlit demos
+- 2026-11-20 12:54 - Explore embeddings
