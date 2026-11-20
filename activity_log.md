@@ -402,3 +402,4 @@
 - 2026-11-19 21:25 - Polish Streamlit demos
 - 2026-11-20 07:43 - Daily progress update
 - 2026-11-20 09:24 - Add text and PDF document loaders with sample data
+- 2026-11-20 10:41 - Expand runnable examples
