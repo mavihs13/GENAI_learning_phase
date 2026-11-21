@@ -415,3 +415,4 @@
 - 2026-11-21 18:29 - Improve documentation
 - 2026-11-21 19:59 - Revisit message handling
 - 2026-11-21 20:04 - Revisit message handling
+- 2026-11-21 22:41 - Practice LangChain examples
