@@ -413,3 +413,4 @@
 - 2026-11-21 11:19 - Polish Streamlit demos
 - 2026-11-21 12:47 - Refine prompt templates
 - 2026-11-21 18:29 - Improve documentation
+- 2026-11-21 19:59 - Revisit message handling
