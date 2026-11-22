@@ -420,3 +420,4 @@
 - 2026-11-22 11:02 - Explore embeddings
 - 2026-11-22 13:43 - Clean up example scripts
 - 2026-11-22 15:29 - Update study notes
+- 2026-11-22 17:37 - Review output parsers
