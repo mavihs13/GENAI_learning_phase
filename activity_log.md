@@ -423,3 +423,4 @@
 - 2026-11-22 17:37 - Review output parsers
 - 2026-11-22 22:42 - Add learning notes
 - 2026-11-22 23:01 - Add learning notes
+- 2026-11-22 23:30 - Explore embeddings
