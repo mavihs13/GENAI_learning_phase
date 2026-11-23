@@ -424,3 +424,4 @@
 - 2026-11-22 22:42 - Add learning notes
 - 2026-11-22 23:01 - Add learning notes
 - 2026-11-22 23:30 - Explore embeddings
+- 2026-11-23 07:04 - Refine prompt templates
