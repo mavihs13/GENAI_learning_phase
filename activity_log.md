@@ -425,3 +425,4 @@
 - 2026-11-22 23:01 - Add learning notes
 - 2026-11-22 23:30 - Explore embeddings
 - 2026-11-23 07:04 - Refine prompt templates
+- 2026-11-23 09:25 - Practice LangChain examples
