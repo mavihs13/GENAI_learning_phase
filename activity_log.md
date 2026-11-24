@@ -432,3 +432,4 @@
 - 2026-11-23 17:44 - Revisit message handling
 - 2026-11-23 18:21 - Expand runnable examples
 - 2026-11-23 23:06 - Review output parsers
+- 2026-11-24 07:28 - Iterate on chatbot flow
