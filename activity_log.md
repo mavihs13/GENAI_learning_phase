@@ -435,3 +435,4 @@
 - 2026-11-24 07:28 - Iterate on chatbot flow
 - 2026-11-24 09:31 - Daily progress update
 - 2026-11-24 10:08 - Improve documentation
+- 2026-11-24 11:04 - Explore embeddings
