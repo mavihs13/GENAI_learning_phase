@@ -437,3 +437,4 @@
 - 2026-11-24 10:08 - Improve documentation
 - 2026-11-24 11:04 - Explore embeddings
 - 2026-11-24 13:35 - Add learning notes
+- 2026-11-24 14:50 - Explore embeddings
