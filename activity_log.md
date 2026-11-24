@@ -434,3 +434,4 @@
 - 2026-11-23 23:06 - Review output parsers
 - 2026-11-24 07:28 - Iterate on chatbot flow
 - 2026-11-24 09:31 - Daily progress update
+- 2026-11-24 10:08 - Improve documentation
