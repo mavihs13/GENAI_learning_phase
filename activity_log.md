@@ -440,3 +440,4 @@
 - 2026-11-24 14:50 - Explore embeddings
 - 2026-11-24 17:55 - Add learning notes
 - 2026-11-24 21:04 - Improve documentation
+- 2026-11-25 07:57 - Test model integrations
