@@ -443,3 +443,4 @@
 - 2026-11-25 07:57 - Test model integrations
 - 2026-11-25 10:24 - Tweak retrieval experiments
 - 2026-11-25 14:58 - Review output parsers
+- 2026-11-25 16:08 - Explore embeddings
