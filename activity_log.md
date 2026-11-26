@@ -448,3 +448,4 @@
 - 2026-11-25 20:38 - Update study notes
 - 2026-11-26 08:23 - Clean up example scripts
 - 2026-11-26 13:32 - Tweak retrieval experiments
+- 2026-11-26 13:46 - Review output parsers
