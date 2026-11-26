@@ -446,3 +446,4 @@
 - 2026-11-25 16:08 - Explore embeddings
 - 2026-11-25 16:23 - Improve documentation
 - 2026-11-25 20:38 - Update study notes
+- 2026-11-26 08:23 - Clean up example scripts
