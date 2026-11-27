@@ -456,3 +456,4 @@
 - 2026-11-26 22:00 - Improve documentation
 - 2026-11-26 22:04 - Update study notes
 - 2026-11-26 23:38 - Improve documentation
+- 2026-11-27 10:51 - Revisit message handling
