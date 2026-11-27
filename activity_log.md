@@ -458,3 +458,4 @@
 - 2026-11-26 23:38 - Improve documentation
 - 2026-11-27 10:51 - Revisit message handling
 - 2026-11-27 14:05 - Clean up example scripts
+- 2026-11-27 14:11 - Explore embeddings
