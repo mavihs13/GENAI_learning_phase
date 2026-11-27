@@ -460,3 +460,4 @@
 - 2026-11-27 14:05 - Clean up example scripts
 - 2026-11-27 14:11 - Explore embeddings
 - 2026-11-27 17:08 - Explore embeddings
+- 2026-11-27 18:07 - Expand runnable examples
