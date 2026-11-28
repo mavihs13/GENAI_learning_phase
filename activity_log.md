@@ -464,3 +464,4 @@
 - 2026-11-27 19:08 - Expand runnable examples
 - 2026-11-28 10:37 - Practice LangChain examples
 - 2026-11-28 11:06 - Improve documentation
+- 2026-11-28 12:32 - Add learning notes
