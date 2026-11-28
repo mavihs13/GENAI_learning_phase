@@ -465,3 +465,4 @@
 - 2026-11-28 10:37 - Practice LangChain examples
 - 2026-11-28 11:06 - Improve documentation
 - 2026-11-28 12:32 - Add learning notes
+- 2026-11-28 18:17 - Test model integrations
