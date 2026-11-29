@@ -477,3 +477,4 @@
 - 2026-11-29 20:12 - Add learning notes
 - 2026-11-29 20:41 - Experiment with chains
 - 2026-11-29 21:56 - Update study notes
+- 2026-11-29 23:25 - Clean up example scripts
