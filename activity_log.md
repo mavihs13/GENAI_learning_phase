@@ -474,3 +474,4 @@
 - 2026-11-29 15:45 - Polish Streamlit demos
 - 2026-11-29 18:26 - Daily progress update
 - 2026-11-29 19:38 - Review output parsers
+- 2026-11-29 20:12 - Add learning notes
