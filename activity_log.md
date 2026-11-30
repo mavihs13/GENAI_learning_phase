@@ -479,3 +479,4 @@
 - 2026-11-29 21:56 - Update study notes
 - 2026-11-29 23:25 - Clean up example scripts
 - 2026-11-30 07:09 - Practice LangChain examples
+- 2026-11-30 07:21 - Add learning notes
