@@ -488,3 +488,4 @@
 - 2026-12-01 09:52 - Test model integrations
 - 2026-12-01 10:52 - Expand runnable examples
 - 2026-12-01 12:05 - Improve documentation
+- 2026-12-01 15:56 - Test model integrations
