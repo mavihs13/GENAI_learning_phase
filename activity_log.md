@@ -492,3 +492,4 @@
 - 2026-12-01 16:58 - Revisit message handling
 - 2026-12-01 20:11 - Test model integrations
 - 2026-12-01 21:48 - Clean up example scripts
+- 2026-12-01 22:49 - Refine prompt templates
