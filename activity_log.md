@@ -486,3 +486,4 @@
 - 2026-11-30 17:04 - Test model integrations
 - 2026-11-30 18:31 - Iterate on chatbot flow
 - 2026-12-01 09:52 - Test model integrations
+- 2026-12-01 10:52 - Expand runnable examples
