@@ -494,3 +494,4 @@
 - 2026-12-01 21:48 - Clean up example scripts
 - 2026-12-01 22:49 - Refine prompt templates
 - 2026-12-02 10:40 - Polish Streamlit demos
+- 2026-12-02 12:46 - Tweak retrieval experiments
