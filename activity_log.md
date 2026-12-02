@@ -497,3 +497,4 @@
 - 2026-12-02 12:46 - Tweak retrieval experiments
 - 2026-12-02 13:17 - Experiment with chains
 - 2026-12-02 13:21 - Review output parsers
+- 2026-12-02 23:43 - Add directory and web loaders with RepoMind PDF corpus

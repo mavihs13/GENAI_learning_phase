@@ -15,6 +15,7 @@ loader  = PyPDFLoader("Shivam_camp.pdf")
 
 docs = loader.load()
 
+
 prompt = PromptTemplate(
     template="Summarize the following content in five lines:\n\n{content}",
     input_variables=["content"]
