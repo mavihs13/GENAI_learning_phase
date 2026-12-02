@@ -493,3 +493,4 @@
 - 2026-12-01 20:11 - Test model integrations
 - 2026-12-01 21:48 - Clean up example scripts
 - 2026-12-01 22:49 - Refine prompt templates
+- 2026-12-02 10:40 - Polish Streamlit demos
