@@ -495,3 +495,4 @@
 - 2026-12-01 22:49 - Refine prompt templates
 - 2026-12-02 10:40 - Polish Streamlit demos
 - 2026-12-02 12:46 - Tweak retrieval experiments
+- 2026-12-02 13:17 - Experiment with chains
