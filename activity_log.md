@@ -496,3 +496,4 @@
 - 2026-12-02 10:40 - Polish Streamlit demos
 - 2026-12-02 12:46 - Tweak retrieval experiments
 - 2026-12-02 13:17 - Experiment with chains
+- 2026-12-02 13:21 - Review output parsers
