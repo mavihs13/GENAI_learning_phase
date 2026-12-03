@@ -500,3 +500,4 @@
 - 2026-12-02 23:43 - Add directory and web loaders with RepoMind PDF corpus
 - 2026-12-03 09:11 - Improve documentation
 - 2026-12-03 10:35 - Clean up example scripts
+- 2026-12-03 15:07 - Review output parsers
