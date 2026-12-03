@@ -504,3 +504,4 @@
 - 2026-12-03 16:26 - Refine prompt templates
 - 2026-12-03 17:40 - Revisit message handling
 - 2026-12-03 18:56 - Add learning notes
+- 2026-12-03 19:53 - Polish Streamlit demos
