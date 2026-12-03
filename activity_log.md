@@ -501,3 +501,4 @@
 - 2026-12-03 09:11 - Improve documentation
 - 2026-12-03 10:35 - Clean up example scripts
 - 2026-12-03 15:07 - Review output parsers
+- 2026-12-03 16:26 - Refine prompt templates
