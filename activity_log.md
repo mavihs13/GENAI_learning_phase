@@ -508,3 +508,4 @@
 - 2026-12-03 20:01 - Review output parsers
 - 2026-12-03 20:23 - Iterate on chatbot flow
 - 2026-12-04 07:23 - Revisit message handling
+- 2026-12-04 07:35 - Test model integrations
