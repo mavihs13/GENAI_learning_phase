@@ -507,3 +507,4 @@
 - 2026-12-03 19:53 - Polish Streamlit demos
 - 2026-12-03 20:01 - Review output parsers
 - 2026-12-03 20:23 - Iterate on chatbot flow
+- 2026-12-04 07:23 - Revisit message handling
