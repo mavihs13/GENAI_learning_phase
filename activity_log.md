@@ -515,3 +515,4 @@
 - 2026-12-04 08:54 - Tweak retrieval experiments
 - 2026-12-04 09:35 - Improve documentation
 - 2026-12-04 10:28 - Revisit message handling
+- 2026-12-04 10:51 - Add learning notes
