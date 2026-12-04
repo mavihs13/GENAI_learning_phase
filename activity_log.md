@@ -513,3 +513,4 @@
 - 2026-12-04 08:26 - Test model integrations
 - 2026-12-04 08:33 - Experiment with chains
 - 2026-12-04 08:54 - Tweak retrieval experiments
+- 2026-12-04 09:35 - Improve documentation
