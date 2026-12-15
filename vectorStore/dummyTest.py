@@ -90,6 +90,8 @@ data = vector_store.get(
     include=["documents", "metadatas", "embeddings"]
 )
 
+print("Data:", data)
+
 #print("embeddings :" , data["embeddings"])
 #print("documents :", data["documents"])
 #print("metadatas :", data["metadatas"])
