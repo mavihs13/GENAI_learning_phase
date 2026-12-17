@@ -337,3 +337,4 @@ for i, doc in enumerate(docs, start=1):
     print("-" * 60)
 
 print("\nRAG Pipeline Completed Successfully!")
+print(docs)
